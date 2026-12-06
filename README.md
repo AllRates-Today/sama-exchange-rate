@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-05 by Saudi Central Bank (SAMA) — 66 rates, first 60 shown. Updated 2026-12-05.</summary>
+<summary>Table as text: published 2026-12-06 by Saudi Central Bank (SAMA) — 66 rates, first 60 shown. Updated 2026-12-06.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -45,7 +45,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | BDT | SAR | reference | 0.03 |
 | BGN | SAR | reference | 2.07888 |
 | BHD | SAR | reference | 9.94563 |
-| BND | SAR | reference | 2.89687 |
+| BND | SAR | reference | 2.89612 |
 | BRL | SAR | reference | 0.6597 |
 | CAD | SAR | reference | 2.63907 |
 | CHF | SAR | reference | 4.40839 |
@@ -71,7 +71,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | KRW | SAR | reference | 0.00283 |
 | KWD | SAR | reference | 11.88777 |
 | LKR | SAR | reference | 0.01126 |
-| LYD | SAR | reference | 0.57862 |
+| LYD | SAR | reference | 0.57937 |
 | MAD | SAR | reference | 0.3686 |
 | MMK | SAR | reference | 0.00178 |
 | MUR | SAR | reference | 0.08035 |
