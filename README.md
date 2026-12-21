@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-20 by Saudi Central Bank (SAMA) — 66 rates, first 60 shown. Updated 2026-12-20.</summary>
+<summary>Table as text: published 2026-12-21 by Saudi Central Bank (SAMA) — 66 rates, first 60 shown. Updated 2026-12-21.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
